@@ -1,6 +1,6 @@
 # Help Desk Ticketing System + Knowledge Base
 
-A small IT help desk I set up with GLPI in Docker to practice the full
+A small IT help desk, which I set up with GLPI in Docker to practice the full
 support loop: a user reports a problem, I troubleshoot and close the ticket,
 then write it up so the next person can fix it themselves.
 
